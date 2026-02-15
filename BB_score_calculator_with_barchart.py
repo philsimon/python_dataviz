@@ -66,7 +66,7 @@ plt.title("Phil's shooting percentage by game")
 # Graph percentages on y-axis
 plt.bar(y_pos, pct_list)
  
-# Graph games on x-axis
+# Graph games on x-axis, beyotches
 plt.xticks(y_pos, game_list)
  
 # Show graphic
